@@ -1,6 +1,6 @@
 Para esx_ambulancejob você precisa editar a função de envio de sinal de socorro, se você quiser fazê-lo funcionar com gcphone
 
-[esx_ambulancejob/client/main.lua#L182](https://github.com/ESX-Org/esx_ambulancejob/blob/c116378a6bed23005e833963d531133411a764f5/client/main.lua#L182)
+[esx_ambulancejob/client/main.lua#L182](https://github.com/ESX-Brasil/esx_ambulancejob/blob/c116378a6bed23005e833963d531133411a764f5/client/main.lua#L182)
 
 ```lua
 function SendDistressSignal()
