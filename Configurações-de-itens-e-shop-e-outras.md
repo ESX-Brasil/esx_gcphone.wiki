@@ -3,7 +3,7 @@
 ### Adicione em seu banco de dados:
 ```sql
 INSERT INTO `items` (`name`, `label`, `limit`) VALUES  
-    ('phone', 'Téléphone', 1)
+    ('phone', 'Telefone', 1)
 ;
 INSERT INTO shops (id, name, item, price) VALUES (98, 'TwentyFourSeven', 'phone', 175), (99, 'RobsLiquor', 'phone', 175), (100, 'LTDgasoline', 'phone', 175);
 ```
@@ -47,7 +47,7 @@ Citizen.CreateThread(function()
 				if qtty > 0 then
 					TooglePhone()
 				else
-					TriggerEvent('esx:showNotification', "Vous n'avez pas de ~r~téléphone~s~")
+					TriggerEvent('esx:showNotification', "Você não tem nenhum ~r~Telefone~s~")
 				end
 			end, 'phone')
 		end
